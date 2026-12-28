@@ -19,18 +19,18 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/slicer-converter"><img alt="npm" src="https://img.shields.io/npm/v/slicer-converter?color=CB3837&label=npm"></a>
-  <a href="https://github.com/Innovgame/slicer-converter/releases"><img alt="version" src="https://img.shields.io/github/v/release/Innovgame/slicer-converter?color=0368FF&label=version"></a>
-  <a href="https://github.com/Innovgame/slicer-converter/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Innovgame/slicer-converter/ci.yml?branch=master&label=ci"></a>
-  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/Innovgame/slicer-converter?color=FF2B6E"></a>
+  <a href="https://github.com/heywebcrab/slicer-converter/releases"><img alt="version" src="https://img.shields.io/github/v/release/heywebcrab/slicer-converter?color=0368FF&label=version"></a>
+  <a href="https://github.com/heywebcrab/slicer-converter/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/heywebcrab/slicer-converter/ci.yml?branch=master&label=ci"></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/heywebcrab/slicer-converter?color=FF2B6E"></a>
 </p>
 
-<a href="https://innovgame.github.io/slicer-converter/"><img alt="切片转换器中的 GOO 图层预览和模型缩略图" src="docs/images/app-preview-2.png"></a>
+<a href="https://heywebcrab.github.io/slicer-converter/"><img alt="切片转换器中的 GOO 图层预览和模型缩略图" src="docs/images/app-preview-2.png"></a>
 
 ```bash
 npm install slicer-converter
 ```
 
-GitHub Packages 的包名为 `@innovgame/slicer-converter`。预编译的命令行程序见 [GitHub Releases](https://github.com/Innovgame/slicer-converter/releases)。
+GitHub Packages 的包名为 `@innovgame/slicer-converter`。预编译的命令行程序见 [GitHub Releases](https://github.com/heywebcrab/slicer-converter/releases)。
 
 ## 目录
 
@@ -86,7 +86,7 @@ slicer-converter 是受 [UVtools](https://github.com/sn4k3/UVtools) 启发的独
 
 ## 命令行
 
-下载 `SHA256SUMS` 和对应平台的二进制文件。预编译版本支持 Windows x64、Linux x64（glibc 或 musl）和 macOS Apple Silicon。见 [GitHub Releases](https://github.com/Innovgame/slicer-converter/releases)。
+下载 `SHA256SUMS` 和对应平台的二进制文件。预编译版本支持 Windows x64、Linux x64（glibc 或 musl）和 macOS Apple Silicon。见 [GitHub Releases](https://github.com/heywebcrab/slicer-converter/releases)。
 
 将本地计算的哈希值与 `SHA256SUMS` 中对应的条目比较。
 
@@ -171,7 +171,7 @@ async function convertToCtb(file: File, workerUrl: URL, signal: AbortSignal) {
 
 ## 浏览器应用
 
-在电脑或手机上打开切片文件、检查图层并导出为其他格式。[打开浏览器应用](https://innovgame.github.io/slicer-converter/)
+在电脑或手机上打开切片文件、检查图层并导出为其他格式。[打开浏览器应用](https://heywebcrab.github.io/slicer-converter/)
 
 <p align="center">
   <img src="docs/images/app-mobile-preview.png" alt="手机端图层预览、文件状态和图层控件" width="240" />

@@ -19,18 +19,18 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/slicer-converter"><img alt="npm" src="https://img.shields.io/npm/v/slicer-converter?color=CB3837&label=npm"></a>
-  <a href="https://github.com/Innovgame/slicer-converter/releases"><img alt="version" src="https://img.shields.io/github/v/release/Innovgame/slicer-converter?color=0368FF&label=version"></a>
-  <a href="https://github.com/Innovgame/slicer-converter/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Innovgame/slicer-converter/ci.yml?branch=master&label=ci"></a>
-  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/Innovgame/slicer-converter?color=FF2B6E"></a>
+  <a href="https://github.com/heywebcrab/slicer-converter/releases"><img alt="version" src="https://img.shields.io/github/v/release/heywebcrab/slicer-converter?color=0368FF&label=version"></a>
+  <a href="https://github.com/heywebcrab/slicer-converter/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/heywebcrab/slicer-converter/ci.yml?branch=master&label=ci"></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/heywebcrab/slicer-converter?color=FF2B6E"></a>
 </p>
 
-<a href="https://innovgame.github.io/slicer-converter/"><img alt="Slicer File Converter showing a GOO layer and its model thumbnail" src="docs/images/app-preview-2.png"></a>
+<a href="https://heywebcrab.github.io/slicer-converter/"><img alt="Slicer File Converter showing a GOO layer and its model thumbnail" src="docs/images/app-preview-2.png"></a>
 
 ```bash
 npm install slicer-converter
 ```
 
-GitHub Packages uses `@innovgame/slicer-converter`. Prebuilt CLI binaries are available on [GitHub Releases](https://github.com/Innovgame/slicer-converter/releases).
+GitHub Packages uses `@innovgame/slicer-converter`. Prebuilt CLI binaries are available on [GitHub Releases](https://github.com/heywebcrab/slicer-converter/releases).
 
 ## Table of Contents
 
@@ -86,7 +86,7 @@ Run `slicer-converter --help` for the full extension list. After initializing We
 
 ## CLI
 
-Download `SHA256SUMS` and a binary for Windows x64, Linux x64 (glibc or musl), or macOS Apple Silicon. [GitHub Releases](https://github.com/Innovgame/slicer-converter/releases)
+Download `SHA256SUMS` and a binary for Windows x64, Linux x64 (glibc or musl), or macOS Apple Silicon. [GitHub Releases](https://github.com/heywebcrab/slicer-converter/releases)
 
 Compare the hash from your platform’s command with the matching entry in `SHA256SUMS`.
 
@@ -171,7 +171,7 @@ See the [browser integration reference](docs/browser-integration-reference.md) f
 
 ## Web App
 
-Open a slicer file, inspect its layers, and export to another format on desktop or mobile. [Launch the web app](https://innovgame.github.io/slicer-converter/)
+Open a slicer file, inspect its layers, and export to another format on desktop or mobile. [Launch the web app](https://heywebcrab.github.io/slicer-converter/)
 
 <p align="center">
   <img src="docs/images/app-mobile-preview.png" alt="Mobile layer preview with file status and layer controls" width="240" />
