@@ -2,7 +2,7 @@ import { useTranslation } from "../../../shared/i18n/i18n";
 
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 
-import type { ParsedHeader } from "@innovgame/slicer-converter";
+import type { ParsedHeader } from "@heywebcrab/slicer-converter";
 
 import type { MobileWorkbenchSession } from "../model/use-mobile-workbench";
 import type { PreviewLayerInteraction } from "../../preview";

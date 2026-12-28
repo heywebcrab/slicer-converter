@@ -1,4 +1,4 @@
-# @innovgame/slicer-converter
+# @heywebcrab/slicer-converter
 
 Browser TypeScript API for opening, previewing, and converting resin slicer files with the Rust/WASM converter.
 
@@ -8,12 +8,12 @@ Browser TypeScript API for opening, previewing, and converting resin slicer file
 npm install slicer-converter
 ```
 
-GitHub Packages uses a different name. Add this to `.npmrc`, then install `@innovgame/slicer-converter`:
+GitHub Packages uses a different name. Add this to `.npmrc`, then install `@heywebcrab/slicer-converter`:
 
 Point the `@innovgame` scope at GitHub Packages in `.npmrc`:
 
 ```text
-@innovgame:registry=https://npm.pkg.github.com
+@heywebcrab:registry=https://npm.pkg.github.com
 ```
 
 ```ts
@@ -29,13 +29,13 @@ The published package includes the compiled JavaScript facade and the release WA
 In this repository, build both artifacts before publishing or packing:
 
 ```bash
-pnpm --filter @innovgame/slicer-converter build
+pnpm --filter @heywebcrab/slicer-converter build
 ```
 
 ## Open A File
 
 ```ts
-import { openSlicerDocumentFile, parseBrowserFileHeader } from "@innovgame/slicer-converter";
+import { openSlicerDocumentFile, parseBrowserFileHeader } from "@heywebcrab/slicer-converter";
 
 const document = await openSlicerDocumentFile({
     file,
@@ -50,7 +50,7 @@ console.log(document.parsedHeader.format, document.parsedHeader.layers.length);
 ## Convert A File
 
 ```ts
-import { convertSlicerFileToBlob } from "@innovgame/slicer-converter";
+import { convertSlicerFileToBlob } from "@heywebcrab/slicer-converter";
 
 const result = await convertSlicerFileToBlob({
     file,
@@ -78,7 +78,7 @@ import {
     syncFormatFacts,
     type ManagedSlicerWorker,
     type SlicerConversionProgress
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 
 export async function convertGeneratedGoo(input: {
     gooBlob: Blob;
@@ -135,7 +135,7 @@ export async function convertGeneratedGoo(input: {
 Build the package before using a local link:
 
 ```powershell
-pnpm --filter @innovgame/slicer-converter build
+pnpm --filter @heywebcrab/slicer-converter build
 ```
 
 ## Advanced Output
@@ -143,7 +143,7 @@ pnpm --filter @innovgame/slicer-converter build
 Use `convertSlicerFileToSink()` when the caller owns the output sink:
 
 ```ts
-import { convertSlicerFileToSink, createBufferedOutputSink, openFileSystemSink } from "@innovgame/slicer-converter";
+import { convertSlicerFileToSink, createBufferedOutputSink, openFileSystemSink } from "@heywebcrab/slicer-converter";
 
 const fileSystemSink = await openFileSystemSink({ suggestedName: "plate.ctb" });
 const output = createBufferedOutputSink(fileSystemSink);
@@ -163,7 +163,7 @@ For lower-level control, `convertSlicerFile()` remains available and returns `bl
 ## Preview Layers
 
 ```ts
-import { createSlicerPreviewSession } from "@innovgame/slicer-converter";
+import { createSlicerPreviewSession } from "@heywebcrab/slicer-converter";
 
 const session = createSlicerPreviewSession({ document });
 const payload = await session.buildDispatchPayload({
@@ -181,7 +181,7 @@ The preview session builds worker payloads for raw encoded layers and ZIP/archiv
 ## Worker Runtime
 
 ```ts
-import { createSlicerWorkerRuntime, startSlicerWorkerEntryRuntime } from "@innovgame/slicer-converter";
+import { createSlicerWorkerRuntime, startSlicerWorkerEntryRuntime } from "@heywebcrab/slicer-converter";
 
 const runtime = createSlicerWorkerRuntime({
     postMessage: (message, transfer) => self.postMessage(message, transfer ?? []),
@@ -210,7 +210,7 @@ import {
     createInstrumentedPatchableOutputSink,
     parseZipDirectory,
     snapshotOutputSinkStats
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 
 const directory = parseZipDirectory(bytes);
 const { sink, stats } = createInstrumentedPatchableOutputSink(outputSink);
@@ -230,7 +230,7 @@ import {
     listExportTargetOptions,
     listImportableFileExtensions,
     validateBrowserFormatBehaviors
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 ```
 
 Use these helpers for UI option lists and browser format validation. Format behavior, archive layout, manifest/config fields, and layer codec behavior should stay aligned with UVTools before changing them.

@@ -6,7 +6,7 @@ import {
     type FileSystemOutputSinkDiagnostic,
     type PatchableSlicerOutputSink as PatchableOutputSink,
     type ResolvedSlicerExportTarget
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 
 import { buildDownloadFilename } from "../../../shared/lib/output";
 

@@ -343,8 +343,8 @@ class FakeZipWorker extends EventTarget {
     // ...
 }
 
-vi.mock("@innovgame/slicer-converter", async () => {
-    const actual = await vi.importActual<typeof SlicerWasmModule>("@innovgame/slicer-converter");
+vi.mock("@heywebcrab/slicer-converter", async () => {
+    const actual = await vi.importActual<typeof SlicerWasmModule>("@heywebcrab/slicer-converter");
     return { ...actual, crc32_bytes: mocks.crc32Bytes };
 });
 ```

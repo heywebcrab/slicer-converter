@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
-import { initSlicerConverter, openSlicerDocumentFile, parseBrowserFileHeader } from "@innovgame/slicer-converter";
+import { initSlicerConverter, openSlicerDocumentFile, parseBrowserFileHeader } from "@heywebcrab/slicer-converter";
 import { decode_layer } from "../../../../packages/slicer-wasm/lib/slicer_converter.js";
 import { fixtureFilePath, loadFilePath } from "../support/fixture-files";
 

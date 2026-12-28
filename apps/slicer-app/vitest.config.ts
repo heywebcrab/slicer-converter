@@ -9,7 +9,7 @@ export default defineConfig({
     resolve: {
         alias: {
             "@": path.resolve(appRoot, "src"),
-            "@innovgame/slicer-converter": path.resolve(appRoot, "../../packages/slicer-wasm/src/index.ts")
+            "@heywebcrab/slicer-converter": path.resolve(appRoot, "../../packages/slicer-wasm/src/index.ts")
         }
     },
     test: {

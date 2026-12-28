@@ -7,7 +7,7 @@ import {
     type SlicerConversionProgress,
     type SlicerConversionResult,
     type SlicerWorkerPoolState as WorkerPoolState
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 
 import { buildConversionStatusMessage } from "./conversion-status-message";
 import { openConversionOutputTarget } from "./conversion-output-target";

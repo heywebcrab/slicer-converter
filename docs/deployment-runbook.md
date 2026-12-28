@@ -158,7 +158,7 @@ macOS 二进制需要在 macOS 上构建。Intel 与 Apple Silicon 分别产出 
 ```bash
 pnpm build:app
 pnpm test:app
-pnpm --filter @innovgame/slicer-converter test:unit
+pnpm --filter @heywebcrab/slicer-converter test:unit
 cargo test --manifest-path rust/Cargo.toml
 ```
 

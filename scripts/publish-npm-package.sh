@@ -29,7 +29,7 @@ cd "$package_dir"
 
 github_status=0
 if [ -n "${GITHUB_TOKEN:-}" ]; then
-    printf '%s\n' "@innovgame:registry=https://npm.pkg.github.com" "//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}" >"$HOME/.npmrc"
+    printf '%s\n' "@heywebcrab:registry=https://npm.pkg.github.com" "//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}" >"$HOME/.npmrc"
     publish_or_skip_existing "https://npm.pkg.github.com" "GitHub Packages" || github_status=$?
 else
     echo "GITHUB_TOKEN is not set. Skipping GitHub Packages."

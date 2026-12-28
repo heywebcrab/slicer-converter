@@ -9,7 +9,7 @@ import {
     type SlicerWorkerPreviewDoneMessage as WorkerPreviewDoneMessage,
     type SlicerWorkerResponse as WorkerResponse,
     type SlicerWorkerPoolState as WorkerPoolState
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 
 import { getErrorMessage } from "../../../shared/lib/errors";
 import type { PreviewImageState, StatusState } from "../../converter/model/converter-view-state";

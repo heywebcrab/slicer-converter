@@ -7,7 +7,7 @@ import {
     type SlicerFormatId,
     type SlicerWorkerPoolState as WorkerPoolState,
     diagnoseExport
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 
 import type { ProgressState, StatusState } from "../../converter/model/converter-view-state";
 import { getErrorMessage } from "../../../shared/lib/errors";

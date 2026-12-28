@@ -30,7 +30,7 @@
 npm install slicer-converter
 ```
 
-GitHub Packages uses `@innovgame/slicer-converter`. Prebuilt CLI binaries are available on [GitHub Releases](https://github.com/heywebcrab/slicer-converter/releases).
+GitHub Packages uses `@heywebcrab/slicer-converter`. Prebuilt CLI binaries are available on [GitHub Releases](https://github.com/heywebcrab/slicer-converter/releases).
 
 ## Table of Contents
 

@@ -1,7 +1,7 @@
 import { renderHook, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import type * as SlicerWasm from "@innovgame/slicer-converter";
+import type * as SlicerWasm from "@heywebcrab/slicer-converter";
 
 const mocks = vi.hoisted(() => ({
     initSlicerConverterWithProgress: vi.fn(),
@@ -11,7 +11,7 @@ const mocks = vi.hoisted(() => ({
     initWorkerPool: vi.fn()
 }));
 
-vi.mock("@innovgame/slicer-converter", async (importOriginal) => ({
+vi.mock("@heywebcrab/slicer-converter", async (importOriginal) => ({
     ...(await importOriginal<typeof SlicerWasm>()),
     getSupportedFormats: mocks.getSupportedFormats,
     initSlicerConverterWithProgress: mocks.initSlicerConverterWithProgress,

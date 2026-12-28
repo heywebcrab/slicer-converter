@@ -7,7 +7,7 @@ import {
     prepareZipEntryWithTimings,
     slicerLayerCodecRuntime,
     startSlicerWorkerEntryRuntime
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 
 const workerScope = self as DedicatedWorkerGlobalScope;
 

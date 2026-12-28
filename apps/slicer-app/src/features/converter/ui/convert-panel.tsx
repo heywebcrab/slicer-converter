@@ -6,7 +6,7 @@ import {
     findSlicerExportTargetMatrixSelection,
     listSlicerExportTargetMatrix,
     type ParsedHeader
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 
 import type { ProgressState, StatusState } from "../model/use-converter-controller";
 import { ConvertIcon, ExportIcon, FileIcon, SlidersIcon } from "./icons";

@@ -30,7 +30,7 @@
 npm install slicer-converter
 ```
 
-GitHub Packages 的包名为 `@innovgame/slicer-converter`。预编译的命令行程序见 [GitHub Releases](https://github.com/heywebcrab/slicer-converter/releases)。
+GitHub Packages 的包名为 `@heywebcrab/slicer-converter`。预编译的命令行程序见 [GitHub Releases](https://github.com/heywebcrab/slicer-converter/releases)。
 
 ## 目录
 

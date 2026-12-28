@@ -1,7 +1,7 @@
 import React from "react";
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
-import { syncFormatFacts } from "@innovgame/slicer-converter";
+import { syncFormatFacts } from "@heywebcrab/slicer-converter";
 
 import { buildFilePickerAccept } from "../../../src/features/converter/ui/file-picker-accept";
 import { FileSummaryCard } from "../../../src/features/converter/ui/file-summary-card";

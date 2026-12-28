@@ -949,7 +949,7 @@ interface TaskMessage {
 
 ```typescript
 // worker.ts
-import { decode_layer, encode_layer, initSlicerConverter } from "@innovgame/slicer-converter";
+import { decode_layer, encode_layer, initSlicerConverter } from "@heywebcrab/slicer-converter";
 
 let ready = false;
 

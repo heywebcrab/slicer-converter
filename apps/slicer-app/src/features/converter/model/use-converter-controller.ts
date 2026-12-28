@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-import { findSlicerExportTargetMatrixSelection, type ParsedHeader } from "@innovgame/slicer-converter";
+import { findSlicerExportTargetMatrixSelection, type ParsedHeader } from "@heywebcrab/slicer-converter";
 
 import type { PreviewImageState, ProgressState, StatusState } from "./converter-view-state";
 import { useRuntimeController } from "../../../app/runtime/use-runtime-controller";

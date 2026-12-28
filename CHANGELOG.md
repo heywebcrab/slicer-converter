@@ -86,7 +86,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 ### Added
 
 - Node can initialise the published package by reading the bundled wasm file. Browser loading still uses `fetch`.
-- The package publishes to GitHub Packages as `@innovgame/slicer-converter`, and to npm as `slicer-converter` when `NPM_TOKEN` is set.
+- The package publishes to GitHub Packages as `@heywebcrab/slicer-converter`, and to npm as `slicer-converter` when `NPM_TOKEN` is set.
 
 <a id="version-012"></a>
 
@@ -97,7 +97,7 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 - GitHub Discussions are enabled.
 - Dependabot checks npm, Cargo, and GitHub Actions weekly.
 - crates.io publishing is wired for tagged releases and waits for `CARGO_REGISTRY_TOKEN`.
-- `@innovgame/slicer-converter` publishes built `dist` and `lib` artifacts to GitHub Packages.
+- `@heywebcrab/slicer-converter` publishes built `dist` and `lib` artifacts to GitHub Packages.
 
 <a id="version-011"></a>
 

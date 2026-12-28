@@ -5,4 +5,4 @@ export {
     isSlicerWorkerError as isAppError,
     toSlicerWorkerError as toAppError,
     toSlicerWorkerErrorMessage as toWorkerErrorMessage
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";

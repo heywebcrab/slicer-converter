@@ -1,4 +1,4 @@
-import type { SupportedFormatCapabilities, SupportedFormatInfo } from "@innovgame/slicer-converter";
+import type { SupportedFormatCapabilities, SupportedFormatInfo } from "@heywebcrab/slicer-converter";
 
 /**
  * @zh 测试用 `IMPORT_EXPORT_CAPABILITIES` capabilities fixture。

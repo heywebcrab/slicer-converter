@@ -1,5 +1,5 @@
 {
-    "name": "@innovgame/slicer-converter",
+    "name": "@heywebcrab/slicer-converter",
     "version": "0.2.0",
     "type": "module",
     "description": "Browser API for opening, previewing, and converting resin slicer files",

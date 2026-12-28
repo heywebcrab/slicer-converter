@@ -708,7 +708,7 @@ describe("browser module structure / 浏览器模块结构", () => {
                 const source = readFileSync(filePath, "utf8");
                 const imports = findImportSpecifiers(source);
                 const forbiddenImports = imports.flatMap((specifier) => {
-                    if (specifier === "@innovgame/slicer-converter") {
+                    if (specifier === "@heywebcrab/slicer-converter") {
                         return [specifier];
                     }
 

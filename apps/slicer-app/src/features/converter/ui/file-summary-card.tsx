@@ -2,7 +2,7 @@ import { useTranslation } from "../../../shared/i18n/i18n";
 
 import { useEffect, useRef, useState, type RefObject } from "react";
 
-import { listImportableFileExtensions, type ParsedHeader } from "@innovgame/slicer-converter";
+import { listImportableFileExtensions, type ParsedHeader } from "@heywebcrab/slicer-converter";
 
 import { formatBytes } from "../../../shared/lib/format";
 import { renderThumbnail } from "../../preview";

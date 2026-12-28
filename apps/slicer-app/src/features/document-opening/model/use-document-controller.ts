@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-import { openSlicerDocumentFile, parseBrowserFileHeader, type SlicerDocument } from "@innovgame/slicer-converter";
+import { openSlicerDocumentFile, parseBrowserFileHeader, type SlicerDocument } from "@heywebcrab/slicer-converter";
 import { getErrorMessage } from "../../../shared/lib/errors";
 import type { StatusState } from "../../converter/model/converter-view-state";
 

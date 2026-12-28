@@ -9,7 +9,7 @@ import {
     type ManagedSlicerWorker as ManagedConversionWorker,
     type SlicerWorkerPoolState as WorkerPoolState,
     type WasmLoadProgress
-} from "@innovgame/slicer-converter";
+} from "@heywebcrab/slicer-converter";
 
 import type { StatusState } from "../../features/converter/model/converter-view-state";
 import { getErrorMessage } from "../../shared/lib/errors";
