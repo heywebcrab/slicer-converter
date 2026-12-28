@@ -4,14 +4,14 @@
     "type": "module",
     "description": "Browser API for opening, previewing, and converting resin slicer files",
     "license": "MIT",
-    "homepage": "https://innovgame.github.io/slicer-converter/",
+    "homepage": "https://heywebcrab.github.io/slicer-converter/",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/Innovgame/slicer-converter.git",
+        "url": "git+https://github.com/heywebcrab/slicer-converter.git",
         "directory": "packages/slicer-wasm"
     },
     "bugs": {
-        "url": "https://github.com/Innovgame/slicer-converter/issues"
+        "url": "https://github.com/heywebcrab/slicer-converter/issues"
     },
     "files": [
         "dist",
