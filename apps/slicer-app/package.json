@@ -1,0 +1,50 @@
+{
+    "name": "@slicer-converter/slicer-app",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "predev": "pnpm --filter @innovgame/slicer-converter build",
+        "dev": "vite",
+        "prebuild": "pnpm --filter @innovgame/slicer-converter build",
+        "build": "vite build",
+        "preview": "vite preview",
+        "test:unit": "node ../../scripts/run-vitest-safe.mjs run --pool=threads",
+        "test:unit:coverage": "node ../../scripts/run-vitest-safe.mjs run --pool=threads --coverage",
+        "test:e2e": "playwright test",
+        "test:e2e:uvtools": "playwright test tests/e2e/uvtools-compat.spec.ts --project=chromium",
+        "test:e2e:roundtrip": "node ../../scripts/clean-roundtrip-downloads.mjs && playwright test tests/e2e/roundtrip.spec.ts --project=chromium --grep @sample && node ../../scripts/collect-roundtrip-compat-report.mjs",
+        "test:e2e:roundtrip:real": "node ../../scripts/clean-roundtrip-downloads.mjs && playwright test tests/e2e/roundtrip.spec.ts --project=chromium --grep @real --workers=4 && node ../../scripts/collect-roundtrip-compat-report.mjs",
+        "test:e2e:roundtrip:real:smoke": "node ../../scripts/clean-roundtrip-downloads.mjs && playwright test tests/e2e/roundtrip.spec.ts --project=chromium --grep @smoke --workers=2 && node ../../scripts/collect-roundtrip-compat-report.mjs",
+        "test:e2e:roundtrip:real:headed": "node ../../scripts/clean-roundtrip-downloads.mjs && playwright test tests/e2e/roundtrip.spec.ts --project=chromium --grep @real --workers=4 --headed && node ../../scripts/collect-roundtrip-compat-report.mjs",
+        "bench": "playwright test --config=playwright.bench.config.ts"
+    },
+    "dependencies": {
+        "@innovgame/slicer-converter": "workspace:*",
+        "class-variance-authority": "^0.7.1",
+        "clsx": "^2.1.1",
+        "driver.js": "^1.9.0",
+        "i18next": "^26.4.3",
+        "lucide-react": "^1.54.0",
+        "radix-ui": "^1.7.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "react-i18next": "^17.0.16",
+        "tailwind-merge": "^3.7.0"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.64.0",
+        "@tailwindcss/vite": "^4.3.3",
+        "@testing-library/jest-dom": "^7.0.1",
+        "@testing-library/react": "^16.3.2",
+        "@testing-library/user-event": "^14.6.1",
+        "@types/react": "^19.3.0",
+        "@types/react-dom": "^19.3.0",
+        "@vitejs/plugin-react": "^6.0.1",
+        "@vitest/coverage-v8": "^5.0.5",
+        "jsdom": "^30.1.2",
+        "tailwindcss": "^4.2.2",
+        "vite": "^8.3.4",
+        "vitest": "^5.0.5"
+    }
+}
