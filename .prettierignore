@@ -1,0 +1,12 @@
+node_modules/
+pnpm-lock.yaml
+dist/
+coverage/
+rust/target/
+packages/slicer-wasm/lib/
+apps/slicer-app/dist/
+rust/data/
+*.wasm
+*.ctb
+*.goo
+*.sl1

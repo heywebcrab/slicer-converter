@@ -1,0 +1,38 @@
+{
+    "name": "@heywebcrab/slicer-converter",
+    "version": "0.2.0",
+    "type": "module",
+    "description": "Browser API for opening, previewing, and converting resin slicer files",
+    "license": "MIT",
+    "homepage": "https://heywebcrab.github.io/slicer-converter/",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/heywebcrab/slicer-converter.git",
+        "directory": "packages/slicer-wasm"
+    },
+    "bugs": {
+        "url": "https://github.com/heywebcrab/slicer-converter/issues"
+    },
+    "files": [
+        "dist",
+        "lib",
+        "README.md"
+    ],
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        }
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "wasm-pack build ../../rust/crates/wasm --target web --release --out-dir ../../../packages/slicer-wasm/lib --out-name slicer_converter && node scripts/remove-lib-gitignore.mjs && tsc -p tsconfig.build.json",
+        "prepublishOnly": "pnpm build",
+        "test:unit": "node ../../scripts/run-vitest-safe.mjs run --pool=threads"
+    },
+    "devDependencies": {
+        "vitest": "^5.0.5"
+    }
+}

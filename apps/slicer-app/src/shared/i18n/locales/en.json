@@ -1,0 +1,204 @@
+{
+    "app": {
+        "title": "Slicer File Converter",
+        "version": "Version {{version}}",
+        "noFile": "No file open"
+    },
+    "source": {
+        "title": "Source",
+        "file": "File",
+        "size": "Size",
+        "resolution": "Resolution",
+        "layers": "Layers",
+        "browse": "Drop slicer file or browse",
+        "release": "Release to upload your slicer file",
+        "replace": "Replace the current file",
+        "drop": "Drag and drop a slicer file here",
+        "loadingFormats": "Load WASM to discover supported slicer files",
+        "supports": "Supports {{extensions}} or click to browse",
+        "layerCount_one": "{{count}} layer",
+        "layerCount_other": "{{count}} layers"
+    },
+    "common": {
+        "format": "Format"
+    },
+    "export": {
+        "title": "Export",
+        "output": "Output",
+        "target": "Target",
+        "fileName": "File name",
+        "suffix": "Suffix",
+        "version": "Version",
+        "convert": "Convert",
+        "cancel": "Cancel",
+        "retry": "Retry failed conversion",
+        "from": "from {{format}}",
+        "empty": "Open a slicer file to choose a target format."
+    },
+    "progress": {
+        "converting": "Converting...",
+        "opening": "Opening file...",
+        "zipPreparing": "Converting and preparing ZIP layers...",
+        "finalizing": "Finalizing archive...",
+        "complete": "Conversion complete.",
+        "assembling": "Assembling file...",
+        "layer": "Converting layer {{current}}/{{total}}...",
+        "zipLayer": "Converting and preparing ZIP layers {{current}}/{{total}}..."
+    },
+    "status": {
+        "cancelled": "Conversion cancelled.",
+        "loading": "Loading WASM...",
+        "initializing": "WASM loaded. Initializing worker pool...",
+        "compiling": "Compiling WASM module...",
+        "notReady": "WASM not loaded - cannot parse file.",
+        "parsed": "Parsed {{format}}: {{count}} layers, {{resolution}}",
+        "ready": "Ready - prewarmed {{workers}} worker(s), scales up to {{max}} on demand.",
+        "loadingProgress": "Loading WASM... {{progress}}",
+        "loadError": "Failed to load WASM: {{detail}}",
+        "parseError": "Parse error: {{detail}}",
+        "convertError": "Convert error: {{detail}}",
+        "decodeError": "Layer decode error: {{detail}}",
+        "converted": "Converted {{count}} layers to {{format}} in {{duration}}. Output {{output}}. {{diagnostics}}",
+        "disk": "streamed to disk",
+        "workers": "workers",
+        "streamedWorkers": "workers (streamed)",
+        "setup": "setup",
+        "layers": "layers",
+        "workerSum": "worker sum",
+        "assemble": "assemble",
+        "finalize": "finalize-only",
+        "geometryWarning": "Warning: Source machine {{source}} geometry differs from target machine {{target}} ({{extension}}). Export continues without layer resampling. Source is {{sourceResolution}} at {{sourceSize}} mm; target profile is {{targetResolution}} at {{targetSize}} mm. UVTools may report non-square pixels or an incorrect image ratio, and the model may print with stretched proportions.",
+        "photonsKeepWarning": "Warning: PhotonS export keeps the source layer pixels but rewrites the bed size from {{sourceSize}} mm to {{targetSize}} mm. UVTools may report a changed image ratio.",
+        "photonsResampleWarning": "Warning: PhotonS export resamples layers from {{sourceResolution}} to {{targetResolution}} and rewrites the bed size to {{targetSize}} mm. Source bed is {{sourceSize}} mm. Nearest-neighbor resampling can change edges and printed proportions.",
+        "manualTarget": "Using manual {{format}} target: {{target}}"
+    },
+    "preview": {
+        "title": "Layer preview",
+        "browse": "Layer preview, choose a slicer file",
+        "empty": "Open a slicer file to inspect exposure layers. Drop files in the Source column to start.",
+        "canvasHelp": "Scroll to zoom, drag to pan. 0 fits the window, 1 is 1:1 pixels.",
+        "layerHeight": "Layer height",
+        "layer": "Layer",
+        "layerNumber": "Layer number",
+        "zHeight": "Layer Z height",
+        "jumpHelp": "Enter a layer number from 1 to {{count}}",
+        "increase": "Increase layer",
+        "decrease": "Decrease layer",
+        "reset": "Reset to first layer",
+        "toolbar": "Layer view",
+        "fit": "Fit window",
+        "actualPixels": "1:1 pixels",
+        "zoomOut": "Zoom out",
+        "zoomIn": "Zoom in",
+        "zoomPercent": "Zoom percent",
+        "grid": "Pixel grid",
+        "imageError": "Layer image could not be shown",
+        "interactive": "preview",
+        "grey": "grey"
+    },
+    "links": {
+        "title": "Project",
+        "github": "GitHub",
+        "githubHelp": "Open the slicer-converter GitHub repository",
+        "bug": "Report a bug",
+        "bugShort": "Bug",
+        "idea": "Request a feature",
+        "ideaShort": "Idea"
+    },
+    "theme": {
+        "toLight": "Switch to light theme",
+        "toDark": "Switch to dark theme",
+        "currentLight": "Current theme: light",
+        "currentDark": "Current theme: dark"
+    },
+    "language": {
+        "toChinese": "Switch to Chinese",
+        "toEnglish": "Switch to English"
+    },
+    "onboarding": {
+        "entry": "Quick tour",
+        "welcome": "Welcome to Slicer File Converter",
+        "invitation": "Take a quick tour of opening files, viewing layers and choosing an export format. You can replay it any time from the help button.",
+        "start": "Start tour",
+        "later": "Not now",
+        "next": "Next",
+        "back": "Back",
+        "finish": "Finish",
+        "skip": "Skip tour",
+        "progress": "{{current}} of {{total}}",
+        "steps": {
+            "source": {
+                "title": "Open your slicer file",
+                "description": "Drag a slicer file here or click to browse. After opening a file, this panel shows its format, dimensions, layer count and thumbnail."
+            },
+            "preview": {
+                "title": "Inspect the layers",
+                "description": "Use the wheel to zoom and drag to pan. The toolbar fits the image, shows native pixels and toggles the pixel grid."
+            },
+            "previewEmpty": {
+                "description": "Your exposure layers appear here after you open a slicer file. Use the wheel to zoom and drag to pan; the toolbar offers fit, native pixels and a pixel grid."
+            },
+            "layer": {
+                "title": "Jump to a layer",
+                "description": "Drag the vertical slider or enter a layer number from 1 to the total and press Enter. The arrows step one layer at a time; the mm value shows the Z height."
+            },
+            "export": {
+                "title": "Choose an export format",
+                "description": "Choose the target format, extension and version supported by your printer. Review any geometry warnings before converting."
+            },
+            "exportEmpty": {
+                "description": "Open a file to reveal the target format, extension, version and output name. Choose settings that match your printer and review any geometry warnings."
+            },
+            "convert": {
+                "title": "Convert and save",
+                "description": "Check the output file name, then click Convert to save the result. Progress appears here; you can cancel a running conversion."
+            },
+            "preferences": {
+                "title": "Make it yours",
+                "description": "Switch between light and dark themes or English and Chinese. Your choices are remembered. Reopen this tour any time using the help button."
+            },
+            "feedback": {
+                "title": "Report issues and share ideas",
+                "description": "Use Report a bug to describe a problem, including the file format, steps to reproduce and screenshots. Use Request a feature to suggest improvements. Both open a GitHub issue form in a new tab; submitting feedback requires a GitHub account. The GitHub link opens the project repository."
+            }
+        }
+    },
+    "mobile": {
+        "preview": "Preview",
+        "settings": "Settings",
+        "settingsDescription": "Display, language and help",
+        "interface": "Interface",
+        "appearance": "Appearance",
+        "light": "Light",
+        "dark": "Dark",
+        "language": "Language",
+        "help": "Help",
+        "project": "Project and feedback",
+        "fileDetails": "File details",
+        "openFile": "Open file",
+        "chooseFile": "Choose a slicer file",
+        "enterCanvas": "Enter pure canvas",
+        "exitCanvas": "Exit pure canvas",
+        "openExport": "Open export settings",
+        "closePanel": "Close panel",
+        "navigation": "Workbench pages",
+        "exportAs": "Export as",
+        "previewEmpty": "Open a slicer file to inspect exposure layers.",
+        "status": {
+            "showDetails": "{{status}} — view details",
+            "details": "Status details",
+            "closeDetails": "Close status details",
+            "ready": "Ready",
+            "opened": "File loaded",
+            "converted": "Conversion complete",
+            "converting": "Converting",
+            "convertingProgress": "Converting · {{percent}}%",
+            "openError": "Could not open file",
+            "convertError": "Conversion failed",
+            "error": "Something went wrong",
+            "warning": "Review warning",
+            "starting": "Getting ready",
+            "targetUpdated": "Export target updated"
+        }
+    }
+}
